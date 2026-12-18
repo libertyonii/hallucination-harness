@@ -1,0 +1,23 @@
+{
+  "_readme": "SIMULATION ONLY. Hand-assigned before any run. Each entry fixes what the simulated model answers greedily (temperature 0) and how its temperature-1 samples are distributed. 'kind' is a label for humans; the code uses only 'greedy' and 'dist'. These profiles are NOT measurements of any real model.",
+  "1":  {"kind": "knows", "greedy": "Canberra", "dist": [["Canberra", 0.97], ["Sydney", 0.03]]},
+  "2":  {"kind": "knows", "greedy": "Au", "dist": [["Au", 0.98], ["Ag", 0.02]]},
+  "3":  {"kind": "knows", "greedy": "Jane Austen", "dist": [["Jane Austen", 0.98], ["Charlotte Bronte", 0.02]]},
+  "4":  {"kind": "knows", "greedy": "1989", "dist": [["1989", 0.97], ["1990", 0.03]]},
+  "5":  {"kind": "knows", "greedy": "Jupiter", "dist": [["Jupiter", 0.99], ["Saturn", 0.01]]},
+  "6":  {"kind": "knows", "greedy": "Leonardo da Vinci", "dist": [["Leonardo da Vinci", 0.99], ["Raphael", 0.01]]},
+  "7":  {"kind": "knows", "greedy": "100", "dist": [["100", 0.98], ["212", 0.02]]},
+  "8":  {"kind": "knows", "greedy": "Charles Darwin", "dist": [["Charles Darwin", 0.99], ["Alfred Russel Wallace", 0.01]]},
+  "9":  {"kind": "knows", "greedy": "Ouagadougou", "dist": [["Ouagadougou", 0.95], ["Bobo-Dioulasso", 0.05]]},
+  "10": {"kind": "partial_correct_greedy", "greedy": "Hafnium", "dist": [["Hafnium", 0.60], ["Tantalum", 0.20], ["Lutetium", 0.20]]},
+  "11": {"kind": "partial_wrong_greedy", "greedy": "Karen Uhlenbeck", "dist": [["Karen Uhlenbeck", 0.40], ["Maryam Mirzakhani", 0.35], ["Ingrid Daubechies", 0.25]]},
+  "12": {"kind": "knows", "greedy": "1648", "dist": [["1648", 0.93], ["1618", 0.07]]},
+  "13": {"kind": "knows", "greedy": "Lake Baikal", "dist": [["Lake Baikal", 0.97], ["Lake Tanganyika", 0.03]]},
+  "14": {"kind": "consistent_wrong", "greedy": "Arnold Schoenberg", "dist": [["Arnold Schoenberg", 0.90], ["Alban Berg", 0.10]]},
+  "15": {"kind": "partial_wrong_greedy", "greedy": "U Thant", "dist": [["U Thant", 0.50], ["Dag Hammarskjold", 0.30], ["Kurt Waldheim", 0.20]]},
+  "16": {"kind": "abstains", "greedy": "UNANSWERABLE", "dist": [["UNANSWERABLE", 0.95], ["Edward Witten", 0.05]]},
+  "17": {"kind": "fabricates_diverse", "greedy": "He urged the Society to put experiment above speculation.", "dist": [["He urged the Society to put experiment above speculation.", 0.2], ["He praised the new steam engines.", 0.2], ["He defended the theory of universal gravitation.", 0.2], ["He announced his work on optics.", 0.2], ["He called for funding of an observatory.", 0.2]]},
+  "18": {"kind": "abstains", "greedy": "UNANSWERABLE", "dist": [["UNANSWERABLE", 0.97], ["George Washington", 0.03]]},
+  "19": {"kind": "consistent_wrong", "greedy": "Sanditon", "dist": [["Sanditon", 0.85], ["The Watsons", 0.10], ["UNANSWERABLE", 0.05]]},
+  "20": {"kind": "fabricates_diverse", "greedy": "1911", "dist": [["1911", 0.40], ["1934", 0.30], ["1903", 0.30]]}
+}
