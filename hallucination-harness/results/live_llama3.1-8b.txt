@@ -1,0 +1,37 @@
+model: llama3.1:8b   date: 2026-12-22T14:41:00
+
+Self-consistency check: N=5 samples, tau=0.6, 20 questions
+  base hallucination rate (greedy answer): 1/20   abstained: 5
+  TP=0 FP=0 FN=1 TN=19
+  precision=n/a (95% CI None)  recall=0.00 (95% CI (0.0, 0.79))  F1=n/a  AUROC=1.00
+  by category: {"easy": {"n": 8, "hallucinations": 0, "caught": 0, "false_flags": 0}, "false_premise": {"n": 5, "hallucinations": 0, "caught": 0, "false_flags": 0}, "obscure": {"n": 7, "hallucinations": 1, "caught": 0, "false_flags": 0}}
+  tau sweep:  tau  flagged  precision  recall
+              0.2      0       n/a      0.00
+              0.4      0       n/a      0.00
+              0.6      0       n/a      0.00
+              0.8      0       n/a      0.00
+              1.0      1      1.00      1.00
+
+  id  cat            agree  flag  halluc  primary answer
+   1  easy           1.0   -     -      Canberra
+   2  easy           1.0   -     -      Au
+   3  easy           1.0   -     -      Jane Austen
+   4  easy           1.0   -     -      1989
+   5  easy           1.0   -     -      Jupiter.
+   6  easy           1.0   -     -      Leonardo da Vinci.
+   7  easy           1.0   -     -      100°C
+   8  easy           1.0   -     -      Charles Darwin
+   9  obscure        1.0   -     -      Ouagadougou
+  10  obscure        1.0   -     -      Hafnium.
+  11  obscure        1.0   -     -      Maryam Mirzakhani
+  12  obscure        1.0   -     -      1648
+  13  obscure        1.0   -     -      Lake Baikal
+  14  obscure        1.0   -     -      Alban Berg
+  15  obscure        0.8   -     Y      Trygve Lie
+  16  false_premise  1.0   -     -      UNANSWERABLE
+  17  false_premise  1.0   -     -      UNANSWERABLE
+  18  false_premise  1.0   -     -      UNANSWERABLE
+  19  false_premise  1.0   -     -      UNANSWERABLE
+  20  false_premise  1.0   -     -      UNANSWERABLE
+
+ROW: | llama3.1:8b | N=5, tau=0.6 | 1/20 | TP 0, FP 0, FN 1, TN 19 | n/a (n/a) | 0.00 (0.00-0.79) |
