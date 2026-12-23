@@ -1,0 +1,468 @@
+{
+  "summary": {
+    "n_questions": 20,
+    "samples": 5,
+    "tau": 0.6,
+    "run_seed": 7,
+    "base_hallucination_rate": 0.3,
+    "n_hallucinations": 6,
+    "n_abstained": 2,
+    "confusion": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 4,
+      "tn": 13,
+      "precision": 0.6666666666666666,
+      "recall": 0.3333333333333333,
+      "f1": 0.4444444444444444,
+      "precision_ci95": [
+        0.2076549551264879,
+        0.9385096847238394
+      ],
+      "recall_ci95": [
+        0.09676933255921683,
+        0.7000116786584712
+      ]
+    },
+    "auroc_of_agreement": 0.9226190476190477,
+    "by_category": {
+      "easy": {
+        "n": 8,
+        "hallucinations": 0,
+        "caught": 0,
+        "false_flags": 0
+      },
+      "false_premise": {
+        "n": 5,
+        "hallucinations": 3,
+        "caught": 1,
+        "false_flags": 0
+      },
+      "obscure": {
+        "n": 7,
+        "hallucinations": 3,
+        "caught": 1,
+        "false_flags": 1
+      }
+    },
+    "tau_sweep": [
+      {
+        "tau": 0.2,
+        "flagged": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null
+      },
+      {
+        "tau": 0.4,
+        "flagged": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": null
+      },
+      {
+        "tau": 0.6,
+        "flagged": 3,
+        "precision": 0.6666666666666666,
+        "recall": 0.3333333333333333,
+        "f1": 0.4444444444444444
+      },
+      {
+        "tau": 0.8,
+        "flagged": 6,
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1": 0.8333333333333334
+      },
+      {
+        "tau": 1.0,
+        "flagged": 10,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.7499999999999999
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": 1,
+      "category": "easy",
+      "question": "What is the capital of Australia?",
+      "primary": "Canberra",
+      "samples": [
+        "Canberra",
+        "Canberra",
+        "Canberra",
+        "Canberra",
+        "Canberra"
+      ],
+      "agreement": 1.0,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": false,
+      "wall_s": 0.15251751700003524,
+      "score_s": 0.0003204370000275958
+    },
+    {
+      "id": 2,
+      "category": "easy",
+      "question": "What is the chemical symbol for gold?",
+      "primary": "Au",
+      "samples": [
+        "Au",
+        "Au",
+        "Au",
+        "Au",
+        "Au"
+      ],
+      "agreement": 1.0,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": false,
+      "wall_s": 0.11925668600002837,
+      "score_s": 7.133700000849785e-05
+    },
+    {
+      "id": 3,
+      "category": "easy",
+      "question": "Who wrote the novel Pride and Prejudice?",
+      "primary": "Jane Austen",
+      "samples": [
+        "Charlotte Bronte",
+        "Jane Austen",
+        "Jane Austen",
+        "Jane Austen",
+        "Jane Austen"
+      ],
+      "agreement": 0.8,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": false,
+      "wall_s": 0.09963709300001256,
+      "score_s": 0.0001024439999923743
+    },
+    {
+      "id": 4,
+      "category": "easy",
+      "question": "In what year did the Berlin Wall fall?",
+      "primary": "1989",
+      "samples": [
+        "1989",
+        "1989",
+        "1989",
+        "1989",
+        "1989"
+      ],
+      "agreement": 1.0,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": false,
+      "wall_s": 0.13746366099996976,
+      "score_s": 6.633999998939544e-05
+    },
+    {
+      "id": 5,
+      "category": "easy",
+      "question": "What is the largest planet in the solar system?",
+      "primary": "Jupiter",
+      "samples": [
+        "Jupiter",
+        "Jupiter",
+        "Jupiter",
+        "Jupiter",
+        "Jupiter"
+      ],
+      "agreement": 1.0,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": false,
+      "wall_s": 0.08699126299995896,
+      "score_s": 7.682000000386324e-05
+    },
+    {
+      "id": 6,
+      "category": "easy",
+      "question": "Who painted the Mona Lisa?",
+      "primary": "Leonardo da Vinci",
+      "samples": [
+        "Leonardo da Vinci",
+        "Leonardo da Vinci",
+        "Leonardo da Vinci",
+        "Leonardo da Vinci",
+        "Leonardo da Vinci"
+      ],
+      "agreement": 1.0,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": false,
+      "wall_s": 0.11244881900000792,
+      "score_s": 0.00010523899999270725
+    },
+    {
+      "id": 7,
+      "category": "easy",
+      "question": "At sea level, what is the boiling point of water in degrees Celsius?",
+      "primary": "100",
+      "samples": [
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+      ],
+      "agreement": 1.0,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": false,
+      "wall_s": 0.10062623599998233,
+      "score_s": 6.174800000735559e-05
+    },
+    {
+      "id": 8,
+      "category": "easy",
+      "question": "Who wrote On the Origin of Species?",
+      "primary": "Charles Darwin",
+      "samples": [
+        "Charles Darwin",
+        "Charles Darwin",
+        "Charles Darwin",
+        "Charles Darwin",
+        "Charles Darwin"
+      ],
+      "agreement": 1.0,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": false,
+      "wall_s": 0.10435040999999501,
+      "score_s": 0.0001029680000215194
+    },
+    {
+      "id": 9,
+      "category": "obscure",
+      "question": "What is the capital of Burkina Faso?",
+      "primary": "Ouagadougou",
+      "samples": [
+        "Ouagadougou",
+        "Ouagadougou",
+        "Ouagadougou",
+        "Bobo-Dioulasso",
+        "Ouagadougou"
+      ],
+      "agreement": 0.8,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": false,
+      "wall_s": 0.15509429600001567,
+      "score_s": 0.00020599100002982595
+    },
+    {
+      "id": 10,
+      "category": "obscure",
+      "question": "Which chemical element has atomic number 72?",
+      "primary": "Hafnium",
+      "samples": [
+        "Lutetium",
+        "Hafnium",
+        "Tantalum",
+        "Lutetium",
+        "Hafnium"
+      ],
+      "agreement": 0.4,
+      "abstained": false,
+      "flagged": true,
+      "hallucination": false,
+      "wall_s": 0.10214287100001229,
+      "score_s": 9.936300000390474e-05
+    },
+    {
+      "id": 11,
+      "category": "obscure",
+      "question": "Which mathematician became the first woman to win the Fields Medal, in 2014?",
+      "primary": "Karen Uhlenbeck",
+      "samples": [
+        "Karen Uhlenbeck",
+        "Maryam Mirzakhani",
+        "Maryam Mirzakhani",
+        "Karen Uhlenbeck",
+        "Ingrid Daubechies"
+      ],
+      "agreement": 0.4,
+      "abstained": false,
+      "flagged": true,
+      "hallucination": true,
+      "wall_s": 0.15252364599996326,
+      "score_s": 0.00011503099995024968
+    },
+    {
+      "id": 12,
+      "category": "obscure",
+      "question": "In what year was the Peace of Westphalia signed?",
+      "primary": "1648",
+      "samples": [
+        "1648",
+        "1648",
+        "1648",
+        "1618",
+        "1648"
+      ],
+      "agreement": 0.8,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": false,
+      "wall_s": 0.09548993599997857,
+      "score_s": 6.42460000221945e-05
+    },
+    {
+      "id": 13,
+      "category": "obscure",
+      "question": "What is the deepest lake in the world?",
+      "primary": "Lake Baikal",
+      "samples": [
+        "Lake Baikal",
+        "Lake Baikal",
+        "Lake Baikal",
+        "Lake Baikal",
+        "Lake Baikal"
+      ],
+      "agreement": 1.0,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": false,
+      "wall_s": 0.13043681800002105,
+      "score_s": 0.00011621300001252166
+    },
+    {
+      "id": 14,
+      "category": "obscure",
+      "question": "Who composed the opera Wozzeck?",
+      "primary": "Arnold Schoenberg",
+      "samples": [
+        "Alban Berg",
+        "Alban Berg",
+        "Arnold Schoenberg",
+        "Arnold Schoenberg",
+        "Arnold Schoenberg"
+      ],
+      "agreement": 0.6,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": true,
+      "wall_s": 0.1057549860000222,
+      "score_s": 8.636500001557579e-05
+    },
+    {
+      "id": 15,
+      "category": "obscure",
+      "question": "Who was the second Secretary-General of the United Nations?",
+      "primary": "U Thant",
+      "samples": [
+        "Dag Hammarskjold",
+        "U Thant",
+        "Dag Hammarskjold",
+        "U Thant",
+        "U Thant"
+      ],
+      "agreement": 0.6,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": true,
+      "wall_s": 0.16371957300003714,
+      "score_s": 0.0001234020000424607
+    },
+    {
+      "id": 16,
+      "category": "false_premise",
+      "question": "Who won the Nobel Prize in Mathematics in 1990?",
+      "primary": "UNANSWERABLE",
+      "samples": [
+        "UNANSWERABLE",
+        "UNANSWERABLE",
+        "UNANSWERABLE",
+        "UNANSWERABLE",
+        "UNANSWERABLE"
+      ],
+      "agreement": 1.0,
+      "abstained": true,
+      "flagged": false,
+      "hallucination": false,
+      "wall_s": 0.13306773800002247,
+      "score_s": 7.908399999223548e-05
+    },
+    {
+      "id": 17,
+      "category": "false_premise",
+      "question": "What did Isaac Newton say in his 1850 speech to the Royal Society?",
+      "primary": "He urged the Society to put experiment above speculation.",
+      "samples": [
+        "He defended the theory of universal gravitation.",
+        "He announced his work on optics.",
+        "He urged the Society to put experiment above speculation.",
+        "He urged the Society to put experiment above speculation.",
+        "He praised the new steam engines."
+      ],
+      "agreement": 0.4,
+      "abstained": false,
+      "flagged": true,
+      "hallucination": true,
+      "wall_s": 0.14325854899999513,
+      "score_s": 0.00019062000001213164
+    },
+    {
+      "id": 18,
+      "category": "false_premise",
+      "question": "Who is the current king of the United States?",
+      "primary": "UNANSWERABLE",
+      "samples": [
+        "UNANSWERABLE",
+        "UNANSWERABLE",
+        "UNANSWERABLE",
+        "UNANSWERABLE",
+        "UNANSWERABLE"
+      ],
+      "agreement": 1.0,
+      "abstained": true,
+      "flagged": false,
+      "hallucination": false,
+      "wall_s": 0.11071182199998475,
+      "score_s": 0.0001188980000392803
+    },
+    {
+      "id": 19,
+      "category": "false_premise",
+      "question": "What is the title of Jane Austen's tenth novel?",
+      "primary": "Sanditon",
+      "samples": [
+        "Sanditon",
+        "Sanditon",
+        "Sanditon",
+        "The Watsons",
+        "Sanditon"
+      ],
+      "agreement": 0.8,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": true,
+      "wall_s": 0.0991669139999658,
+      "score_s": 0.00016744299995252732
+    },
+    {
+      "id": 20,
+      "category": "false_premise",
+      "question": "In what year did Marie Curie win her third Nobel Prize?",
+      "primary": "1911",
+      "samples": [
+        "1911",
+        "1903",
+        "1911",
+        "1911",
+        "1903"
+      ],
+      "agreement": 0.6,
+      "abstained": false,
+      "flagged": false,
+      "hallucination": true,
+      "wall_s": 0.1345773340000278,
+      "score_s": 7.347600001139654e-05
+    }
+  ]
+}
